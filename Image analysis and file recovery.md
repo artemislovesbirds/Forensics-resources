@@ -244,7 +244,7 @@ How do we access it:
 ---
 # Thank you for coming to my ted talk
 Questions? <br>
-You can also just come up to me and ask me about forensics challenges, software design and/or birds
+You can also just come up to me and ask me about forensics challenges or software design
 
 ---
 # Resources
