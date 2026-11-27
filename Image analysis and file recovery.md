@@ -5,12 +5,6 @@
 # whoami
 My name is Mia <br>
 I study software design and I am writing my thesis <br>
-I made the 'Bird Lover' and 'Something sounds off' challenges <br>
-  - And no one has solved them yet! Go and do them right after this
-  - Fun and bird related forensics (Steganography)
-  - Not related to disk forensics
-<br>
-In retrospect I should have done a workshop on Steganography so you could actually do them (oh well)
 
 ---
 # Brief introduction to the topic
@@ -43,17 +37,16 @@ Challenges that deal with topics like:
   - Skills are transferable: reverse engineering
 ---
 # What I need from you
-  - I assume you know how a CTF works (if not raise your hand)
+  - I assume you know how a CTF works
   - Please install sleuthkit now if you want to follow along and haven't already installed it
     - on linux: sudo apt install sleuthkit
     - Mac and Windows: download available online, just search for "sleuthkit download"
   - If you want to do the harder challenges on this topic install autopsy (comes with Kali linux)
-  - Please ask questions if you are confused (about forensics, not in general)
-  - Please clap at the end and tell me how good it was
+  - Please ask questions if you are confused
 ---
 # What you will (hopefully) learn
 1. The digital forensics and CTF forensics procedure
-2. Brief recap about file systems (could be its own workshop, this is the sweet and ***short*** version)
+2. Brief recap about file systems (could be its own workshop, this is the sweet, ***short***, and very simplified version)
 3. File deletion on different file systems
 4. How to access disk images while ensuring the integrity of the data
 5. How to recover deleted files
@@ -137,7 +130,7 @@ What happens when a file is deleted?
    - Crypto-erase -> data not recoverable
 7. Bonus:
    - StegFS
-   - exFAT (read the paper because this is fun)
+   - exFAT
 ---
 # Safe disk analysis
 ## Assuming you receive an img file
@@ -238,7 +231,7 @@ How do we access it:
 4. Goal of an attacker is to manipulate these logs
 ### Making data unsalvageable
 1. shred - (linux) - think of a paper shredder, goes over an changes the file multiple times so it is difficult to find the original content
-2. encryption - impossible (if choosing secure crypto) to retrieve without the key, remember to safely handle/delete the key!
+2. encryption - impossible (if choosing secure crypto) to retrieve without the key, remember to safely handle/delete the key! Can be an issue in mobile forensics
 ### File manipulation
 1. Steganography, goal -> hide data in seemingly normal files
 ### And more: i.e. if you were to think like a malware designer
